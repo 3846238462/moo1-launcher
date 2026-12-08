@@ -79,10 +79,12 @@ rm -rf ~/.config/moo-launcher
 rm -rf ~/.local/share/moo-launcher   # only if you also want the save backups gone
 ```
 
-For a truly clean sweep, one more location: your actual in-game
-saves (`SAVE*.GAM`) live in your game folder itself, so deleting your
-game copy removes those as well. The backups folder above is the only
-other place the launcher ever puts them.
+To remove just your save games (without removing the game): open
+your game folder and delete them by hand. They are the files named
+`SAVE1.GAM`, `SAVE2.GAM`, and so on — one per save slot, up to
+`SAVE7.GAM`. The launcher itself never deletes these; they are part
+of your game copy. Deleting the whole game folder removes them along
+with everything else.
 
 The uninstaller removes only the launcher's own folders above —
 anything you stored inside them yourself would be removed too, so
