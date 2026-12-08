@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MOO1 Launcher
+GenericName=Game launcher
+Comment=Launch your own copy of the 1993 original, verified and tuned
+Exec=@OPTDIR@/launcher.py
+Icon=applications-games
+Terminal=false
+Categories=Game;
